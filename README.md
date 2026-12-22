@@ -14,17 +14,15 @@ HRConnect Solutions is a SaaS HR platform catering to the Indian market. The pro
 - Understand version control practices.
 - Prepare for Python data manipulation using pandas.
 
-## Technologies
+## Technologies Used
 
 - Python
 - Git
 - GitHub
 - Pandas
 
-## Role
+## Internship Details
 
-AI & Machine Learning Intern
-
-## Organization
-
-HRConnect Solutions
+- Organization: HRConnect Solutions
+- Role: AI & Machine Learning Intern
+- Sprint: 1 – Development Environment and Version Control
