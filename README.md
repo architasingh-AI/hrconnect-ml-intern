@@ -1,28 +1,21 @@
-# HRConnect Solutions ML Internship - Sprint 1
+# HRConnect User Activity Data Cleaning
 
-## Project Overview
+This project creates a deliberately messy sample user sign-up/activity export and cleans it with pandas.
 
-This repository contains the work completed during Sprint 1 of my AI & Machine Learning Internship at HRConnect Solutions.
+## Files
+- `data/raw_user_activity.csv`: 35 raw sample rows with duplicate user IDs, missing values, and mixed date formats.
+- `clean_data.py`: cleaning script.
+- `data/cleaned_user_activity.csv`: generated output after running the script.
 
-HRConnect Solutions is a SaaS HR platform catering to the Indian market. The project focuses on establishing a structured development environment and learning data processing and version control.
+## Run
+```bash
+python -m pip install -r requirements.txt
+python clean_data.py
+```
 
-## Sprint 1 Objectives
-
-- Set up the development environment.
-- Learn Git and GitHub.
-- Create and manage a project repository.
-- Understand version control practices.
-- Prepare for Python data manipulation using pandas.
-
-## Technologies Used
-
-- Python
-- Git
-- GitHub
-- Pandas
-
-## Internship Details
-
-- Organization: HRConnect Solutions
-- Role: AI & Machine Learning Intern
-- Sprint: 1 – Development Environment and Version Control
+Cleaning policy:
+- Missing text values are replaced with `Unknown`.
+- Exact duplicate rows are removed.
+- For repeated `user_id` values, the last row in the export is retained.
+- Date columns are parsed with mixed-format support and written as `YYYY-MM-DD HH:MM:SS`.
+- Missing or unparseable dates remain blank in the cleaned CSV.
