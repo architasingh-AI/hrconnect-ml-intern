@@ -1,0 +1,31 @@
+user_id,full_name,email,department,signup_date,activity_timestamp
+U001,Aarav Mehta,aarav.m@example.com,Engineering,2026-05-01 00:00:00,2026-06-01 09:15:00
+U002,Diya Sharma,diya.s@example.com,Human Resources,2026-01-05 00:00:00,2026-01-06 10:20:00
+U003,Kabir Rao,kabir.r@example.com,Product,2026-07-01 00:00:00,2026-05-02 09:10:00
+U004,Anaya Gupta,anaya.g@example.com,Sales,2026-08-01 00:00:00,2026-09-01 12:10:00
+U005,Ishaan Verma,ishaan.v@example.com,Marketing,2026-01-09 00:00:00,2026-01-10 13:30:00
+U006,Myra Nair,myra.n@example.com,Finance,2026-10-01 00:00:00,
+U007,Reyansh Kapoor,reyansh.k@example.com,Engineering,2026-01-11 00:00:00,2026-01-12 08:45:00
+U008,Saanvi Iyer,saanvi.i@example.com,Customer Support,2026-01-12 00:00:00,2026-01-13 09:00:00
+U009,Advik Malhotra,advik.m@example.com,Unknown,2026-01-13 00:00:00,2026-01-14 14:25:00
+U010,Aadhya Joshi,aadhya.j@example.com,Sales,2026-01-14 00:00:00,2026-01-15 15:40:00
+U011,Vivaan Das,vivaan.d@example.com,Engineering,2026-01-15 00:00:00,
+U012,Kiara Menon,kiara.m@example.com,Human Resources,2026-01-16 00:00:00,2026-01-17 10:10:00
+U013,Arjun Bhat,arjun.b@example.com,Finance,2026-01-17 00:00:00,2026-01-18 11:30:00
+U014,Sara Khan,sara.k@example.com,Marketing,2026-01-18 00:00:00,2026-01-19 16:00:00
+U015,Atharv Singh,atharv.s@example.com,Customer Support,2026-01-19 00:00:00,2026-01-20 09:50:00
+U016,Ira Chawla,ira.c@example.com,Operations,2026-01-20 00:00:00,2026-06-02 10:00:00
+U017,Rudra Pillai,rudra.p@example.com,Engineering,2026-01-21 00:00:00,2026-01-22 13:15:00
+U018,Avni Sethi,avni.s@example.com,Sales,2026-01-22 00:00:00,
+U019,Dhruv Shah,dhruv.s@example.com,Finance,2026-01-23 00:00:00,2026-01-24 08:30:00
+U020,Tara Reddy,tara.r@example.com,Marketing,2026-01-24 00:00:00,2026-01-25 10:45:00
+U021,Neil Thomas,neil.t@example.com,Customer Support,2026-01-25 00:00:00,2026-01-26 11:55:00
+U022,Aisha Roy,aisha.r@example.com,Unknown,2026-01-26 00:00:00,2026-01-27 14:05:00
+U023,Yuvaan Khanna,yuvaan.k@example.com,Engineering,2026-01-27 00:00:00,2026-01-28 15:20:00
+U024,Meera Kulkarni,meera.k@example.com,Human Resources,2026-01-28 00:00:00,
+U025,Parth Jain,parth.j@example.com,Unknown,2026-01-29 00:00:00,
+U026,Zoya Ali,zoya.a@example.com,Finance,2026-01-30 00:00:00,2026-01-31 10:35:00
+U027,Krish Patel,krish.p@example.com,Marketing,2026-01-31 00:00:00,2026-02-01 11:45:00
+U028,Nisha Bose,nisha.b@example.com,Customer Support,2026-02-01 00:00:00,2026-02-02 12:55:00
+U029,Om Prakash,om.p@example.com,Engineering,2026-02-02 00:00:00,
+U030,Rhea D'Souza,rhea.ds@example.com,Sales,2026-02-03 00:00:00,2026-02-04 14:15:00
